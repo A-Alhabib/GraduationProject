@@ -172,13 +172,6 @@ If you use this work in your research, please cite:
 }
 ```
 
-## 👥 Contributors
-
-| Name |
-|------|
-| Ahmed Alhabib
-
-
 ## 🙏 Acknowledgments
 
 - Qassim University, College of Computer, Information Technology Department
